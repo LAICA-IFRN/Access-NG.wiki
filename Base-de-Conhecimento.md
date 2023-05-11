@@ -1,6 +1,10 @@
 # Base de conhecimento
 Coloque aqui as coisas que vc precisou para descobrir algo
 
+## Desenvolvimento
+### Windows + WSL
+* Compartilhar a seria para VcCode: https://learn.microsoft.com/pt-br/windows/wsl/connect-usb
+
 ## ESP8266
 Coisas referentes ao ESP8266
 
